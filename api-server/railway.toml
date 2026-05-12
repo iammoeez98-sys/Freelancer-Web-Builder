@@ -3,6 +3,3 @@ buildCommand = "echo 'Skipping build — using pre-built dist'"
 
 [deploy]
 startCommand = "node --enable-source-maps ./dist/index.mjs"
-
-[variables]
-RAILPACK_INSTALL_CMD = "true"

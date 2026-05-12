@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "install": {
+    "cmd": "echo 'Skipping install — using pre-built dist'"
+  }
+}
